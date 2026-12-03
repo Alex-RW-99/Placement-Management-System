@@ -1,0 +1,5 @@
+Placement Notification Module
+
+1. Application status notifications.
+2. Interview schedule notifications.
+3. Selection result notifications.
